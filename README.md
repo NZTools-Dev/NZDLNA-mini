@@ -1,6 +1,7 @@
 # 📻 NZDLNA-mini
 
-가볍고 빠르게 실행할 수 있는 윈도우용 미니 DLNA 미디어 서버(Portable DLNA Server) 프로그램입니다. 로컬 네트워크 안에서 스마트 TV나 미디어 플레이어로 PC의 영상, 음악, 사진을 간편하게 스트리밍할 수 있습니다.
+가볍고 빠르게 실행할 수 있는 윈도우용 미니 DLNA 미디어 서버(Portable DLNA Server) 프로그램입니다. 
+로컬 네트워크 안에서 스마트 TV나 미디어 플레이어로 PC의 영상, 음악, 사진을 간편하게 스트리밍할 수 있습니다.
 
 <img width="492" height="449" alt="스크린샷 2026-08-06 110233" src="https://github.com/user-attachments/assets/1989a840-d9df-438e-8885-aeccac367cc9" />
 
